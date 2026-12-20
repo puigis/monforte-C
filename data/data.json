@@ -1,7 +1,7 @@
 {
  "equip": "C.B. Monforte \"C\"",
  "competicio": "Lliga Catalana Tres Bandes · 1a Divisió · Grup A",
- "updated": "2026-12-16T18:58+00:00",
+ "updated": "2026-12-20T14:37+00:00",
  "players": [
   {
    "id": "castro-tellez-henry",
@@ -27,6 +27,11 @@
    "id": "mejia-arias-duvan",
    "name": "Mejia Arias, Duvan",
    "initial": "0.525"
+  },
+  {
+   "id": "panadero-espin-andres",
+   "name": "Panadero Espín, Andrés",
+   "initial": "0.479"
   },
   {
    "id": "puig-latre-isaac",
@@ -229,6 +234,43 @@
      "res": "G"
     }
    ]
+  },
+  {
+   "id": "j06",
+   "jornada": "6",
+   "date": "2026-12-19",
+   "rival": "S.B. LA UNIÓ CORAL \"A\"",
+   "venue": "L",
+   "results": [
+    {
+     "pid": "hernandez-giraldo-fabian-alberto",
+     "car": 31,
+     "ent": 50,
+     "sm": 5,
+     "res": "P"
+    },
+    {
+     "pid": "chuecos-enriquez-luis",
+     "car": 25,
+     "ent": 50,
+     "sm": 3,
+     "res": "G"
+    },
+    {
+     "pid": "puig-latre-isaac",
+     "car": 29,
+     "ent": 50,
+     "sm": 3,
+     "res": "P"
+    },
+    {
+     "pid": "panadero-espin-andres",
+     "car": 32,
+     "ent": 50,
+     "sm": 10,
+     "res": "G"
+    }
+   ]
   }
  ],
  "calendar": [
@@ -272,7 +314,7 @@
    "date": "2026-12-19",
    "rival": "S.B. LA UNIÓ CORAL \"A\"",
    "venue": "L",
-   "played": false
+   "played": true
   },
   {
    "jornada": "7",
